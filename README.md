@@ -1,8 +1,8 @@
 # Polar Night SOL Hourly Sprint
 
 [![make.fun bounty](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
-[![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/rank.svg?repo=/Alter2728/u-gentle-badger-68-polar-night-sol-c2a96242/)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
-[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/reward.svg?repo=/Alter2728/u-gentle-badger-68-polar-night-sol-c2a96242/)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+[![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Alter2728/u-gentle-badger-68-polar-night-sol-c2a96242/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Alter2728/u-gentle-badger-68-polar-night-sol-c2a96242/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
 
 A defensive momentum paper-trading bot for the make.fun
 [Polar Night SOL Hourly Sprint](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242)
