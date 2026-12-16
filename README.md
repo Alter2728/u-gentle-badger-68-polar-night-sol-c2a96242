@@ -13,7 +13,7 @@ Nothing trades for real.
 
 - Opens with a modest sleeve in the liquid majors (SOL / WETH / JITOSOL,
   20% each) and keeps the rest in cash while history builds.
-- Every six hourly bars it re-ranks the universe (FARTCOIN, JITOSOL,
+- Every twelve hourly bars it re-ranks the universe (FARTCOIN, JITOSOL,
   POPCAT, RAY, SOL, WETH, WIF) by blended 8-bar / 24-bar momentum minus a
   volatility penalty, requiring price above its 18-bar EMA. Only the top
   three names with a positive score get a ~21% target weight (inside the

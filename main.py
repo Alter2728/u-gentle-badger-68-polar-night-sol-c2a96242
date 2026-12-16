@@ -6,7 +6,7 @@ Idea, in plain terms:
   * Start with a modest sleeve in the liquid majors (SOL / WETH / JITOSOL)
     so the bot is never sitting in cash while it gathers its first history,
     but keep a large cash buffer in case the window opens by falling.
-  * Every six hourly bars, rank the whole universe by a blend of 8-bar and
+  * Every twelve hourly bars, rank the whole universe by a blend of 8-bar and
     24-bar momentum, penalised by hourly volatility, and require price to
     sit above its 18-bar exponential average. Only the top three names
     with a genuinely positive score earn a target weight (~21% each,
@@ -40,9 +40,9 @@ MAJORS = ("SOL", "WETH", "JITOSOL")
 STARTER_WEIGHT = 0.20          # each major at the open; 60% invested, 40% cash
 TARGET_WEIGHT = 0.21           # each of the top-3 momentum names
 FALLBACK_WEIGHT = 0.10         # half-size majors sleeve when nothing qualifies
-REBALANCE_EVERY = 6            # hourly bars between momentum re-ranks
+REBALANCE_EVERY = 12            # hourly bars between momentum re-ranks
 FIRST_REBALANCE = 12           # tradable bars of history before the first re-rank
-DRIFT_BAND = 0.025             # only trade drift larger than 2.5% of equity
+DRIFT_BAND = 0.04              # only trade drift larger than 4% of equity
 LATE_DRIFT_BAND = 0.006        # tighter band late, if trades are still owed
 MIN_SCORE = 0.001              # momentum score must clear +0.1% to qualify
 HARD_STOP = -0.055             # sell a position down 5.5% versus its cost
